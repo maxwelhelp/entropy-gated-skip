@@ -1,0 +1,16 @@
+{
+  "epsilon": 0.15,
+  "baseline_ppl": 121.1,
+  "skip_mlp_ppl": 158.8,
+  "delta_ppl_pct": 31.1,
+  "baseline_time_s": 0.523,
+  "gated_time_s": 0.495,
+  "delta_time_pct": 5.5,
+  "layers_skip_mlp": [
+    2,
+    4,
+    6,
+    10
+  ],
+  "texts_in_norm": "3/15"
+}
